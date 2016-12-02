@@ -4,4 +4,4 @@ As all that MADKing does is generate and send a specific kind of documents neede
 
 MADKing serve a compilare moduli di messa a disposizione per supplenze a tempo determinato (MAD) in formato pdf, e a spedirli automaticamente a mezzo PEC alle scuole italiane (potenzialmente, a _tutte_ le scuole italiane).
 
-Per il momento, le uniche istruzioni scritte le trovi in [questo file](https://github.com/DavGatto/MADKing/blob/master/LeggimiPrimaCheFaiCazzate.txt)
+Per il momento, le uniche istruzioni scritte le trovi in [questo file](https://github.com/DavGatto/MADKing/blob/master/LeggimiPrimaCheFaiCazzate.txt).
